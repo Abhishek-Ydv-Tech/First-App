@@ -4,6 +4,15 @@ from dotenv import load_dotenv
 import time
 
 load_dotenv()
+import streamlit as st
+
+st.set_page_config(
+    page_title="Abhi App ",
+    page_icon="📊",
+    layout="wide",  # Optional: emoji, Material icon like ":material/analytics:", or image path
+)
+
+
 
 # st.title("✈️🌍Travel Assiantance")
 
