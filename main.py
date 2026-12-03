@@ -105,13 +105,21 @@ Plan a tripo and share answer in bullet format"""
 if st.button("Plan Trip"):
     interaction = client.interactions.create(
         model="gemini-3.5-flash-lite",
-        input=prompt)
+        input=prompt,
+        
+        generation_config={
+       "temperature":0.7,
+       "top_p":1.0,
+       "max_output_tokens":1000
+    }
+        )
 
 
     with st.spinner("Wait for it....",show_time=True):
         time.sleep(5)
 
-    st.success("Yooo here are some amazing suggestion!!!")    
+    
+    
     st.write(interaction.output_text)
 
 
